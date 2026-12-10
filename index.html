@@ -3,8 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Il Gran'Giottepienza</title>
+    <title>S.T.E.L.L.A</title>
     <style>
+        @font-face {
+        font-family: AlteHaasGrotesk;
+        src: url(fonts/AlteHaasGroteskRegular.ttf);
+        }
+        body {
+            font-family: AlteHaasGrotesk;
+            src: url(fonts/AlteHaasGroteskRegular.ttf);
+            font-weight: normal;
+            margin-left: 10px;
+            margin-right: 10px;
+            letter-spacing: -1px;
+            font-size: 42px;
+            color: #ffffff;
+            background-color: #000000;
+        }
+        h2 {
+            font-weight:normal;
+            color: #ffffff;
+            display: flex;
+            height: 100px;
+            justify-content: center;
+            text-align: center;
+            font-size: 32px;
+        }
         .div_header{
             display: inline-flex;
             padding: 20px;
@@ -24,45 +48,18 @@
             border-radius: 40px;
             overflow: hidden;
             object-fit: contain;
-            
         }
         .paragraph{
             width: 50%;
             line-height: 1.0;
         }
-    </style>
-    <style>
         .text
         {
             font-weight: bold;
-            font-family: Alte Haas Grotesk;
-            src: url(AlteHaasGrotesk-Regular.ttf);
             letter-spacing: -6px;
             -webkit-text-stroke: 5px rgb(255, 255, 255);
             paint-order: stroke fill;
             line-height: 1;
-        }
-    </style>
-
-    <style>
-        body {
-            font-family: Alte Haas Grotesk;
-            src: url(AlteHaasGrotesk-Regular.ttf);
-            font-weight: normal;
-            margin-left: 10px;
-            margin-right: 10px;
-            letter-spacing: -1px;
-            font-size: 42px;
-            color: #ffffff;
-            background-color: #000000;
-        }
-
-        h2 {
-            font-weight:normal;
-            color: #ffffff;
-            line-height: 0.1;
-            display: flex;
-            justify-content: center;
         }
     </style>
 </head>
@@ -70,18 +67,21 @@
     <h1 STYLE="color: #000000;", align="center"; class="text";>
         Olá, mundo!
     </h1>
-    <h2>bão?</h2>
+    <h2>
+        <br>Or hello, world!</br>
+        <br>I will make this an english writing practice, 'kay? c:</br>
+    </h2>
     <div class="div_header">
         <div class="paragraph">
-            <p>Esse é um parágrafo teste ó</p>
-            <ol>
-                <li>Dá pra simular diálogos</li>
-                <li>Tipo assim</li>
-                <li>Tá ligado?</li>
-            </ol>
+            <p>Movies i must watch:</p>
+            <ul type="circle">
+                <li>Pusher Trilogy</li>
+                <li>Good Will Hunting</li>
+                <li>Any movie from David Lynch</li>
+            </ul>
         </div>
         <div class="image">
-            <img src="sicseben.jpg" alt="Sonic 67" width="300px",class="image", round-corners="50px">
+            <img src="imgs/sicseben.jpg" alt="Sonic 67" width="300px",class="image", round-corners="50px">
         </div>
     </div>
     
